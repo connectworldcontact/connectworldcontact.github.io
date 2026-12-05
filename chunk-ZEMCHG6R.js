@@ -1,0 +1,1 @@
+var i=(e=>(e[e.NewRef=1]="NewRef",e[e.AgainstRef=2]="AgainstRef",e[e.Advance=3]="Advance",e[e.OnAccount=4]="OnAccount",e))(i||{}),u={1:"New Ref",2:"Agst Ref",3:"Advance",4:"On Account"};var o={contra:1,payment:2,receipt:3,journal:4};function c(t){let n=Object.entries(o).find(([,r])=>r===t);return n?n[0]:null}export{i as a,u as b,o as c,c as d};

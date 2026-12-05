@@ -1,0 +1,1 @@
+import{T as o,sb as e}from"./chunk-TOPPYTTH.js";var t="https://smokily-flowerless-milo.ngrok-free.dev",r=typeof ERPPRO_API_ORIGIN=="string"&&ERPPRO_API_ORIGIN?ERPPRO_API_ORIGIN:t,n=new o("API_BASE_URL",{providedIn:"root",factory:()=>e()?"/api/v1":`${r}/api/v1`}),R=new o("HUB_URL",{providedIn:"root",factory:()=>e()?"/hubs/erp":`${r}/hubs/erp`});export{n as a,R as b};

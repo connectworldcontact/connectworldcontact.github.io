@@ -1,0 +1,1 @@
+import{f as n}from"./chunk-BQWQXA3X.js";import{a as o}from"./chunk-VD4T76YJ.js";import{o as e}from"./chunk-YHYFXAA5.js";import{Ob as t,V as r}from"./chunk-TOPPYTTH.js";var l=()=>r(e).selectSignal(n)()?!0:(r(o).warning("Open a company first (F3 Select Company)."),r(t).createUrlTree(["/company/select"]));export{l as a};

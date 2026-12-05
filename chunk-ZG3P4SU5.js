@@ -1,0 +1,1 @@
+import{f as e,g as r}from"./chunk-HRPD3AFV.js";function c(o,i){return["/vouchers",...e.includes(o)?["invoice"]:r(o)?["inventory"]:[],i]}function u(o){o.lastSuccessfulNavigation?.previousNavigation?history.back():o.navigate(["/vouchers/day-book"])}export{c as a,u as b};
